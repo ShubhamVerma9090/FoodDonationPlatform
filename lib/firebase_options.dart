@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDF_Q3ZYoUPEgVSUAYO7LFig2Jugux2xhQ',
+    apiKey: 'Something',
     appId: '1:765983182567:web:57bb90b9f5cfcaead2dc42',
     messagingSenderId: '765983182567',
     projectId: 'food-donation-tracker-dea3f',
@@ -52,7 +52,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDjFI7YnFq07sMQ1NMxqAQJNVAv8ou9kxc',
+    apiKey: 'something',
     appId: '1:765983182567:android:58e73f981e2b073dd2dc42',
     messagingSenderId: '765983182567',
     projectId: 'food-donation-tracker-dea3f',
@@ -61,7 +61,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCRdHI0ghOQVyCTmvhaC55gm6SBKA0yXMc',
+    apiKey: 'something',
     appId: '1:765983182567:ios:d7758b8afa93ccacd2dc42',
     messagingSenderId: '765983182567',
     projectId: 'food-donation-tracker-dea3f',
@@ -71,7 +71,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCRdHI0ghOQVyCTmvhaC55gm6SBKA0yXMc',
+    apiKey: 'something',
     appId: '1:765983182567:ios:d7758b8afa93ccacd2dc42',
     messagingSenderId: '765983182567',
     projectId: 'food-donation-tracker-dea3f',
@@ -81,7 +81,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDF_Q3ZYoUPEgVSUAYO7LFig2Jugux2xhQ',
+    apiKey: 'something',
     appId: '1:765983182567:web:a336c64d265ed31fd2dc42',
     messagingSenderId: '765983182567',
     projectId: 'food-donation-tracker-dea3f',
