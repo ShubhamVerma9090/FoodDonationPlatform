@@ -43,7 +43,7 @@ class _ReportsPageState extends State<ReportsPage> {
 
   // List of recipients for the email report
   static const List<Map<String, String>> _recipients = [
-    {'email': 'shubham.verma@mytwu.ca', 'name': 'Admin'},
+    {'email': 'something@gmail.com', 'name': 'Admin'},
     // Add more recipients here
   ];
 
